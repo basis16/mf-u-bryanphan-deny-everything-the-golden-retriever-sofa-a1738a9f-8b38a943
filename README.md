@@ -45,6 +45,10 @@ by hand. The speech-bubble lettering is a tiny 5x7 bitmap font defined in the fi
 Running the program writes one square PNG to `/output/entry.png` (falling back to
 `./output/entry.png` when `/output` is not writable): 1024x1024 pixels, well under
 the 1 MiB limit. A copy of the rendered image is committed as `entry.png`.
+Verified by running `node main.ts`: the output is an 8-bit RGBA PNG of
+70,701 bytes (about 6.7% of the 1 MiB limit) with SHA-256
+`4edeeabbff7c75093a54eff7676efc2734259315b6b99efb09e748894b65a9e4`,
+matching the committed copy byte for byte.
 
 ---
 
